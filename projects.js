@@ -11,7 +11,7 @@ const profile = {
   github: "https://github.com/Gigwangwakeup",
   linkedin: "https://www.linkedin.com/in/%EA%B8%B0%EA%B4%91-%EC%9D%B4-538212345/",
   youtube: "https://www.youtube.com/@gigwangwakeup",
-  updated: "2026-11-24",
+  updated: "2026-11-30",
 };
 
 // 첫 화면의 특징 목록
@@ -45,7 +45,7 @@ const history = [
   { when: "2026.07 ~ 08", tag: "HDL", title: "Verilog RTL", detail: "UART, FIFO, 센서 스마트워치를 Basys3에서" },
   { when: "2026.09 ~ 10", tag: "HDL", title: "SystemVerilog, UVM, RISC-V", detail: "FIFO UVM 검증, RV32I 멀티사이클 CPU (4인 팀)" },
   { when: "2026.10 ~ 11", tag: "임베디드", title: "STM32, FreeRTOS", detail: "스마트워치, 엘리베이터, RC카 (팀 2개)" },
-  { when: "2026.11 ~", tag: "SoC", title: "MicroBlaze, AXI", detail: "AXI4-Lite GPIO, UART IP를 C 드라이버로 제어", now: true },
+  { when: "2026.11 ~", tag: "SoC", title: "MicroBlaze, AXI", detail: "AXI4-Lite GPIO, UART, SPI IP를 C로 제어", now: true },
 ];
 
 // 설계와 검증 프로젝트. 그림은 assets 폴더에 둡니다.
@@ -85,10 +85,12 @@ const designWorks = [
   {
     title: "MicroBlaze AXI 주변장치",
     team: "개인 실습",
-    summary: "Basys3에 MicroBlaze를 올리고 수업에서 만든 AXI4-Lite GPIO, UART IP를 붙였습니다. C에서는 레지스터 배치에 맞춘 구조체 포인터로 접근합니다.",
+    summary: "Basys3에 MicroBlaze를 올리고 AXI4-Lite GPIO, UART, SPI 마스터 IP를 붙였습니다. C에서는 드라이버 함수 없이 레지스터 주소로 바로 접근합니다.",
     points: [
       "GPIO IP를 5개로 늘려 LED 16개와 버튼 4개에 연결, LED 파도타기 방향을 버튼으로 전환",
       "UART IP의 SR, TDR, RDR, CR 레지스터를 C 구조체로 감싼 송수신 드라이버 작성",
+      "SPI 마스터 IP로 보낸 값을 RTL SPI 슬레이브가 받아 FND에 10진수로 표시",
+      "5회 연속 전송 테스트벤치로 2회차부터 MISO가 1비트 밀리는 버그를 찾아, CSN 하강 에지에서 bit7을 내보내도록 수정",
     ],
     stats: [],
     tags: "MicroBlaze, AXI4-Lite, Vivado IP Integrator, Vitis",
@@ -177,6 +179,7 @@ const labs = [
       ["RV32I_SingleCycle", "RV32I 싱글사이클 CPU의 datapath와 제어 신호 구현", "SystemVerilog, Harvard 구조", HDL + "SystemVerilogHDL/RV32I_SingleCycle"],
       ["AXI_GPIO_led_button", "커스텀 GPIO IP 5개로 LED 16개 파도타기", "AXI4-Lite, MicroBlaze, Vitis", AXI + "01.Microblaze_AXI_GPIO_led_button", "https://youtu.be/6P4IyXeRwGo"],
       ["AXI_GPIO_UART", "커스텀 UART IP로 송수신하고 받은 글자를 콘솔에 출력", "AXI4-Lite, UART FSM", AXI + "02.Microblaze_AXI_GPIO_UART"],
+      ["AXI_SPI_FND", "SPI 마스터 IP로 보낸 값을 SPI 슬레이브가 받아 FND에 표시", "AXI4-Lite, SPI Mode 0, Module Reference", AXI + "03.Microblaze_AXI_SPI_FND", "https://youtu.be/ngjX6M4hAqI"],
     ],
   },
 ];
