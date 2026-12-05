@@ -52,14 +52,14 @@ const history = [
 const designWorks = [
   {
     title: "RV32I 멀티사이클 CPU와 APB 버스",
-    team: "4인 팀 프로젝트. 맡은 일: CPU 구조와 명령어, APB 연결, AI 검증과 결함 수정",
+    team: "4인 팀 프로젝트. 맡은 일: CPU 구조와 명령어, APB 연결 참여, 제출 후 AI 검증과 결함 수정",
     summary: "RISC-V CPU와 AMBA APB 버스를 설계해 RAM, GPI, GPO, GPIO를 연결하고 Basys3 보드에서 동작을 확인했습니다.",
     points: [
-      "싱글사이클에서 타이밍 위반(10.31ns)이 나서 멀티사이클로 전환",
+      "멀티사이클 제어 FSM에서 store와 load를 뺀 명령어를 3단계로 줄여 R형 실행 50ns에서 30ns",
       "C로 작성한 0~10 누적합 프로그램을 CPU에서 실행해 sum = 55 확인",
       "AI 에이전트로 엣지 케이스를 검증해 결함 8건을 찾아 수정",
     ],
-    stats: [["100MHz 타이밍 여유", "WNS +1.676ns"], ["엣지 케이스", "14 / 15 통과"], ["AI 검증 점수", "50에서 81"]],
+    stats: [["100MHz 타이밍 여유 (본인 수정본)", "WNS +1.676ns"], ["시스템 시뮬레이션 (수정 전 8 / 18)", "18 / 18 통과"], ["AI 검증 점수", "50에서 81"]],
     tags: "SystemVerilog, RISC-V, AMBA APB, Vivado",
     image: { src: "assets/cpu-sum-waveform.png", width: 1920, height: 900, alt: "누적합 프로그램의 스택 프레임, 어셈블리, 시뮬레이션 파형. 최종 sum = 55가 표시되어 있다." },
     caption: "누적합 프로그램 실행 결과. Dmem의 sum이 55가 된다",
