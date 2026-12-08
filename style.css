@@ -266,7 +266,7 @@ body.menu-open .burger span:nth-child(3) { transform: translateY(-6.5px) rotate(
 .timing-head p, .boards-head p, .labs-head p { grid-column: 8 / span 5; color: var(--muted); }
 .history {
   position: relative; list-style: none; margin: 56px 0 0; padding: 0;
-  display: grid; grid-template-columns: 1.35fr repeat(5, 1fr); column-gap: 20px;
+  display: grid; grid-template-columns: 1.35fr repeat(6, 1fr); column-gap: 20px;
 }
 /* 시간축 선: 보이면 왼쪽에서 오른쪽으로 그어짐 */
 .history::before {

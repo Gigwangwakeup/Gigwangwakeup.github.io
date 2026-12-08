@@ -46,7 +46,8 @@ const history = [
   { when: "2026.07 ~ 08", tag: "HDL", title: "Verilog RTL", detail: "UART, FIFO, 센서 스마트워치를 Basys3에서" },
   { when: "2026.09 ~ 10", tag: "HDL", title: "SystemVerilog, UVM, RISC-V", detail: "FIFO UVM 검증, RV32I 멀티사이클 CPU (4인 팀)" },
   { when: "2026.10 ~ 11", tag: "임베디드", title: "STM32, FreeRTOS", detail: "스마트워치, 엘리베이터, RC카 (팀 2개)" },
-  { when: "2026.11 ~", tag: "SoC", title: "MicroBlaze, AXI", detail: "AXI4-Lite GPIO, UART, SPI IP를 C로 제어", now: true },
+  { when: "2026.11", tag: "SoC", title: "MicroBlaze, AXI", detail: "AXI4-Lite GPIO, UART, SPI IP를 C로 제어" },
+  { when: "2026.12 ~", tag: "HDL", title: "VGA", detail: "640×480@60Hz 타이밍, MMCM 픽셀 클럭으로 SMPTE 컬러바", now: true },
 ];
 
 // 설계와 검증 프로젝트. 그림은 assets 폴더에 둡니다.

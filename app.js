@@ -96,7 +96,7 @@ document.addEventListener("click", (event) => {
 
 });
 
-// 이력 타임라인: 한 줄에 여섯 칸. 지금 하는 칸에 표시.
+// 이력 타임라인: 한 줄에 일곱 칸. 지금 하는 칸에 표시.
 $("history").innerHTML = history.map((h) => `<li class="step${h.now ? " now" : ""}">
     <span class="dot" aria-hidden="true"></span>
     <p class="when">${esc(h.when)}${h.now ? ' <span class="now-tag">지금</span>' : ""}</p>
