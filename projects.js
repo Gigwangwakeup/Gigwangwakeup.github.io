@@ -4,6 +4,7 @@
 const STM32 = "https://github.com/Gigwangwakeup/STM32-Clang/tree/main/";
 const HDL = "https://github.com/Gigwangwakeup/HDL/tree/main/";
 const AXI = "https://github.com/Gigwangwakeup/Verilog-HDL/tree/main/basys3/AXI/";
+const VGA = "https://github.com/Gigwangwakeup/Verilog-HDL/tree/main/basys3/VGA/";
 
 const profile = {
   name: "이기광",
@@ -11,7 +12,7 @@ const profile = {
   github: "https://github.com/Gigwangwakeup",
   linkedin: "https://www.linkedin.com/in/%EA%B8%B0%EA%B4%91-%EC%9D%B4-538212345/",
   youtube: "https://www.youtube.com/@gigwangwakeup",
-  updated: "2026-11-30",
+  updated: "2026-12-08",
 };
 
 // 첫 화면의 특징 목록
@@ -180,6 +181,7 @@ const labs = [
       ["AXI_GPIO_led_button", "커스텀 GPIO IP 5개로 LED 16개 파도타기", "AXI4-Lite, MicroBlaze, Vitis", AXI + "01.Microblaze_AXI_GPIO_led_button", "https://youtu.be/6P4IyXeRwGo"],
       ["AXI_GPIO_UART", "커스텀 UART IP로 송수신하고 받은 글자를 콘솔에 출력", "AXI4-Lite, UART FSM", AXI + "02.Microblaze_AXI_GPIO_UART"],
       ["AXI_SPI_FND", "SPI 마스터 IP로 보낸 값을 SPI 슬레이브가 받아 FND에 표시", "AXI4-Lite, SPI Mode 0, Module Reference", AXI + "03.Microblaze_AXI_SPI_FND", "https://youtu.be/ngjX6M4hAqI"],
+      ["VGA_SMPTE_Colorbar", "640×480@60Hz VGA 타이밍을 구현해 화면조정용 SMPTE 컬러바 출력", "VGA 동기 신호, Clocking Wizard(MMCM)", VGA + "01.vga_smpte_colorbar", "https://youtu.be/q4n_iV7p6cg"],
     ],
   },
 ];
