@@ -323,14 +323,15 @@ body.menu-open .burger span:nth-child(3) { transform: translateY(-6.5px) rotate(
 .work ul { margin: 16px 0 0; padding-left: 18px; display: grid; gap: 8px; }
 .work li::marker { color: var(--muted); }
 .work .tags { margin-top: 18px; font-size: var(--small); }
-.links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
-.links a {
-  display: inline-flex; align-items: center; height: 36px; padding: 0 14px; border-radius: 6px; text-decoration: none; font-size: 13.5px; font-weight: 500;
-  border: 1px solid rgba(198,198,198,0.45);
-  background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(0,0,0,0.45) 50%, rgba(160,175,200,0.08));
-  transition: border-color 0.3s, box-shadow 0.3s;
+.links { display: grid; gap: 10px; width: 240px; max-width: 100%; margin-top: 20px; }
+.links a, .video span {
+  display: flex; align-items: center; gap: 10px; border: 1px solid #2b323d; border-radius: 8px;
+  background: #0d131c; color: #e8ebf0; font-weight: 500; text-decoration: none;
+  transition: border-color 0.2s, background 0.2s;
 }
-.links a:hover { border-color: rgba(220,230,255,0.75); box-shadow: 0 0 20px rgba(170,200,255,0.22); text-shadow: none; }
+.links a { height: 50px; padding: 0 18px; font-size: 16px; }
+.links svg, .video svg { width: 24px; height: 24px; flex: none; }
+.links a:hover, .video:hover span { border-color: #5b6675; background: #141c28; text-shadow: none; }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin: 24px 0 0; background: var(--border-soft); border-radius: 10px; overflow: hidden; }
 .stats div { background: #0e0e0f; padding: 14px 16px; }
 .stats dt { font-size: 13px; color: var(--muted); }
@@ -343,11 +344,7 @@ body.menu-open .burger span:nth-child(3) { transform: translateY(-6.5px) rotate(
 .video:focus-visible { outline-offset: -4px; }
 .video img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; opacity: 0.85; padding: 0 !important; background: #000 !important; transition: opacity 0.3s, transform 0.6s var(--ease); }
 .video:hover img { opacity: 1; }
-.video span {
-  position: absolute; left: 16px; bottom: 16px; display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 6px;
-  background: linear-gradient(180deg, #ffffff 0%, #e7e7e7 48%, #cfcfcf 100%); color: #111; font-size: 13.5px; font-weight: 600;
-}
-.video:hover span { box-shadow: 0 0 22px var(--glow); }
+.video span { position: absolute; left: 16px; bottom: 16px; height: 44px; padding: 0 16px; font-size: 15px; }
 .video-frame { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; }
 
 /* 보드 사진 */
