@@ -12,7 +12,7 @@ const profile = {
   github: "https://github.com/Gigwangwakeup",
   linkedin: "https://www.linkedin.com/in/%EA%B8%B0%EA%B4%91-%EC%9D%B4-538212345/",
   youtube: "https://www.youtube.com/@gigwangwakeup",
-  updated: "2026-12-08",
+  updated: "2026-12-23",
 };
 
 // 첫 화면의 특징 목록
@@ -47,7 +47,8 @@ const history = [
   { when: "2026.09 ~ 10", tag: "HDL", title: "SystemVerilog, UVM, RISC-V", detail: "FIFO UVM 검증, RV32I 멀티사이클 CPU (4인 팀)" },
   { when: "2026.10 ~ 11", tag: "임베디드", title: "STM32, FreeRTOS", detail: "스마트워치, 엘리베이터, RC카 (팀 2개)" },
   { when: "2026.11", tag: "SoC", title: "MicroBlaze, AXI", detail: "AXI4-Lite GPIO, UART, SPI IP를 C로 제어" },
-  { when: "2026.12 ~", tag: "HDL", title: "VGA", detail: "640×480@60Hz 타이밍, MMCM 픽셀 클럭으로 SMPTE 컬러바", now: true },
+  { when: "2026.12", tag: "SoC", title: "VGA 영상 처리", detail: "SMPTE 컬러바, OV7670 카메라 크로마키 시스템 (6인 팀)" },
+  { when: "2026.12 ~", tag: "프로젝트", title: "팀 최종 프로젝트", detail: "진행 중", now: true },
 ];
 
 // 설계와 검증 프로젝트. 그림은 assets 폴더에 둡니다.
@@ -67,6 +68,23 @@ const designWorks = [
     caption: "누적합 프로그램 실행 결과. Dmem의 sum이 55가 된다",
     github: HDL + "SystemVerilogHDL/RV32I_MultiCycle_APB",
     youtube: "",
+  },
+  {
+    title: "VGA 크로마키와 필터 시스템",
+    team: "6인 팀 프로젝트. 맡은 일: SCCB, TOP 작업, 배경 저장 방식 제안",
+    summary: "Basys3에서 OV7670 카메라 영상을 실시간으로 처리해 VGA로 출력합니다. 초록 배경을 흰색, 하늘, 해변으로 바꾸고 필터 7종을 적용하며, 휴대폰 블루투스로 제어합니다.",
+    points: [
+      "OV7670 레지스터를 읽고 쓰는 SCCB 통신 모듈 작성",
+      "TOP에서 모듈을 연결하며 틀린 부분을 고치고 크로마키를 보완",
+      "남은 BRAM이 1.5개라 최소 13개가 필요한 배경 2장을 LUT에 두도록 제안 (전체 LUT 53%)",
+      "AI(Claude)를 활용해 디더링과 YUV422를 적용하고 초록 등고선을 완화",
+    ],
+    stats: [],
+    tags: "SystemVerilog, MicroBlaze, OV7670, SCCB, VGA, Vivado, Vitis",
+    image: { src: "https://img.youtube.com/vi/2BxC12OzazU/maxresdefault.jpg", width: 1280, height: 720, alt: "크로마키 데모 화면. 왼쪽은 배경이 해변으로 바뀐 카메라 영상, 오른쪽은 명령을 보내는 휴대폰 화면" },
+    caption: "휴대폰 명령으로 배경을 해변으로 바꾼 데모 영상",
+    github: "https://github.com/Gigwangwakeup/Project2-VGA-Chroma-Key-Filter-System",
+    youtube: "https://youtu.be/2BxC12OzazU",
   },
   {
     title: "FIFO UVM 검증",

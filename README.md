@@ -6,11 +6,11 @@
 
 ## 사이트에서 볼 수 있는 것
 
-- 이력 한눈에 보기: FPGA 연구원으로 일한 2년 7개월과, 그 뒤 교육과정에서 거친 단계(Verilog, SystemVerilog와 UVM, STM32, SoC)
+- 이력 한눈에 보기: FPGA 연구원으로 일한 2년 7개월과, 그 뒤 교육과정에서 거친 단계(Verilog, SystemVerilog와 UVM, STM32, SoC, VGA 영상 처리, 진행 중인 팀 최종 프로젝트)
 - 경력: 전력설비 부분방전(PD) 진단 장비의 FPGA 로직 설계와 검증
-- 설계와 검증 프로젝트: RV32I 멀티사이클 CPU와 APB 버스(4인 팀), FIFO UVM 검증, MicroBlaze AXI 주변장치, VGA SMPTE 컬러바 출력, UART로 제어하는 시계와 스톱워치
+- 설계와 검증 프로젝트: RV32I 멀티사이클 CPU와 APB 버스(4인 팀), VGA 크로마키와 필터 시스템(6인 팀), FIFO UVM 검증, MicroBlaze AXI 주변장치, UART로 제어하는 시계와 스톱워치
 - 보드 프로젝트: 카드 권한 엘리베이터, FreeRTOS RC카, 스텝모터 아날로그 시계, STM32 스마트워치. 사진은 직접 찍은 실물이고, 영상이 있는 프로젝트는 그 자리에서 재생됩니다.
-- 실습 기록: STM32와 Basys3 실습별 코드와 영상 링크
+- 실습 기록: STM32와 Basys3 실습별(VGA SMPTE 컬러바 포함) 코드와 영상 링크
 - 연락처: 이메일, GitHub, LinkedIn, YouTube
 
 팀 프로젝트는 사이트에 팀 인원과 제가 맡은 부분을 따로 적었습니다.
