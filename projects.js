@@ -88,7 +88,7 @@ const designWorks = [
   },
   {
     title: "FIFO UVM 검증",
-    team: "개인 실습",
+    team: "교육과정 개인 과제",
     summary: "Synopsys VCS와 Verdi 환경에서 UVM 1.2 테스트벤치를 만들어 FIFO를 검증했습니다. 레퍼런스 모델과 비교하는 scoreboard가 설계 버그를 잡았습니다.",
     points: [
       "리셋 직후 empty가 0으로 나오는 DUT 버그를 찾아 empty <= 1로 수정",
@@ -104,7 +104,7 @@ const designWorks = [
   },
   {
     title: "MicroBlaze AXI 주변장치",
-    team: "개인 실습",
+    team: "교육과정 개인 과제",
     summary: "Basys3에 MicroBlaze를 올리고 AXI4-Lite GPIO, UART, SPI 마스터 IP를 붙였습니다. C에서는 드라이버 함수 없이 레지스터 주소로 바로 접근합니다.",
     points: [
       "GPIO IP를 5개로 늘려 LED 16개와 버튼 4개에 연결, LED 파도타기 방향을 버튼으로 전환",
@@ -121,7 +121,7 @@ const designWorks = [
   },
   {
     title: "UART로 제어하는 시계와 스톱워치",
-    team: "개인 실습",
+    team: "교육과정 개인 과제",
     summary: "FPGA 시계와 스톱워치를 버튼뿐 아니라 PC에서 보낸 문자로도 제어합니다. 테스트벤치에서 생긴 race condition의 원인을 파형으로 찾아 해결했습니다.",
     points: [
       "16배 오버샘플링 UART RX, TX FSM과 ASCII 명령 디코더 구현",
@@ -158,7 +158,7 @@ const boardWorks = [
   },
   {
     title: "스텝모터 아날로그 시계",
-    team: "개인 실습",
+    team: "교육과정 개인 과제",
     text: "28BYJ-48 스텝모터 3개로 시침, 분침, 초침을 움직입니다. 4096스텝이 60으로 나누어 떨어지지 않아 누적 시간 전체를 스텝으로 환산해 오차가 쌓이지 않게 했습니다.",
     tags: "STM32, 스텝모터, DS3231 RTC",
     image: { src: "assets/photo-clock.jpg", width: 1080, height: 1134, alt: "스텝모터 3개와 시간이 표시된 LCD, NUCLEO 보드가 연결된 브레드보드" },
@@ -167,7 +167,7 @@ const boardWorks = [
   },
   {
     title: "STM32 스마트워치",
-    team: "개인 실습",
+    team: "교육과정 개인 과제",
     text: "버튼 하나로 달력, 온습도, 거리, 스톱워치 화면을 바꿉니다. 버튼 입력을 링 버퍼 큐에 이벤트로 넣었다가 꺼내 쓰는 구조로 만들었습니다.",
     tags: "STM32, 이벤트 큐, I2C, EXTI",
     image: { src: "assets/photo-smartwatch.jpg", width: 1095, height: 908, alt: "시간과 온습도가 표시된 LCD, 버튼 3개, NUCLEO 보드가 연결된 브레드보드" },
